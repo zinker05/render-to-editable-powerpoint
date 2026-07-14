@@ -1,0 +1,17 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
+~$*.pptx
+~$*.ppt
+
+# Build output (keep source only)
+ppt_build/output/
+ppt_build/backups/
